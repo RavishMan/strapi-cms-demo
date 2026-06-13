@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product",
+    "description": "Банковские продукты: карты, вклады, кредиты, переводы"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "name":          { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "slug":          { "type": "uid", "targetField": "name", "required": true },
+    "category":      { "type": "enumeration", "enum": ["card","deposit","loan","transfer","service","wallet","account"], "required": true },
+    "hero_title":    { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "hero_subtitle": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "description":   { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "tariff_pdf":    { "type": "media", "multiple": false, "allowedTypes": ["files"] },
+    "cover_image":   { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "is_featured":   { "type": "boolean", "default": false },
+    "order":         { "type": "integer", "default": 0 }
+  }
+}

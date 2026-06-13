@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "homepage_banners",
+  "info": {
+    "singularName": "homepage-banner",
+    "pluralName": "homepage-banners",
+    "displayName": "Homepage Banner",
+    "description": "Слайдер и Hero-блоки главной страницы"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "title":     { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "subtitle":  { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "cta_text":  { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "cta_link":  { "type": "string" },
+    "image":     { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "order":     { "type": "integer", "default": 0 },
+    "is_active": { "type": "boolean", "default": true }
+  }
+}

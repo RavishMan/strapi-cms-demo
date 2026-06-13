@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "branch_countries",
+  "info": {
+    "singularName": "branch-country",
+    "pluralName": "branch-countries",
+    "displayName": "Branch Country",
+    "description": "Страны присутствия банка"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "country": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "city":    { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "address": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "phone":   { "type": "string" },
+    "flag":    { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "order":   { "type": "integer", "default": 0 }
+  }
+}

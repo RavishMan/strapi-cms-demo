@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tariff_archives",
+  "info": {
+    "singularName": "tariff-archive",
+    "pluralName": "tariff-archives",
+    "displayName": "Tariff Archive",
+    "description": "Архив PDF тарифов с датами вступления в силу"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "title":          { "type": "string", "required": true },
+    "file":           { "type": "media", "multiple": false, "required": true, "allowedTypes": ["files"] },
+    "effective_date": { "type": "date", "required": true },
+    "locale_code":    { "type": "enumeration", "enum": ["ru","uz","en"], "default": "ru" },
+    "note":           { "type": "text" }
+  }
+}

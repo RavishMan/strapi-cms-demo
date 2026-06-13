@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "vacancies",
+  "info": {
+    "singularName": "vacancy",
+    "pluralName": "vacancies",
+    "displayName": "Vacancy",
+    "description": "Вакансии банка"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "title":        { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "slug":         { "type": "uid", "targetField": "title" },
+    "department":   { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "location":     { "type": "string", "default": "Ташкент" },
+    "description":  { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "requirements": { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "is_active":    { "type": "boolean", "default": true }
+  }
+}
